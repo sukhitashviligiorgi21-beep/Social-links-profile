@@ -1,0 +1,39 @@
+body{
+    background-color: hsl(0, 0%, 9%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+.div1{
+    background-color: hsl(0, 0%, 12%);
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+}
+.div1 .img{
+    width: 70px;
+    border-radius: 50%;
+}
+.div1 .h1{
+    color: hsl(0, 0%, 100%);
+}
+.div1 .p1{
+    color: hsl(75, 94%, 57%);
+}
+.div1 .p2{
+    color: hsl(10, 0%, 20%);
+}
+.div1 button{
+    margin: 5px;
+    width: 240px;
+    height: 35px;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    border: none;
+    border-radius: 5px;
+}
+
+
+
